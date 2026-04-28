@@ -1,0 +1,33 @@
+{
+	"folders": [
+		{
+			"name": "al-dev-central-server:HSBUS",
+			"uri": "isfs://al-dev-central-server:hsbus/"
+		},
+		{
+			"name": "al-dev-central-server:HSCUSTOM",
+			"uri": "isfs://al-dev-central-server:hscustom/"
+		},
+		{
+			"name": "al-dev-central-server:%SYS",
+			"uri": "isfs://al-dev-central-server:%sys/"
+		},
+		{
+			"name": "al-dev-central-server:HSREGISTRY",
+			"uri": "isfs://al-dev-central-server:hsregistry/"
+		},
+		{
+			"name": "al-tst-central001:HSCUSTOM",
+			"uri": "isfs://al-tst-central001:hscustom/"
+		},
+		{
+			"name": "Workspace",
+			"path": "."
+		}
+	],
+	"settings": {
+		"intersystems.servers": {
+
+		}
+	}
+}
